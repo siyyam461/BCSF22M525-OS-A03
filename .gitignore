@@ -1,0 +1,11 @@
+# build artifacts
+bin/
+obj/
+
+# editor files
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
